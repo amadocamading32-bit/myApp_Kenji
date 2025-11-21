@@ -1,0 +1,51 @@
+body{
+    position:sticky
+}
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  max-width: 200px;
+  margin: 20px auto;
+  text-align: left;
+  font-family: arial;
+  z-index: -1;
+  width: 50% auto;
+  height: 150px auto;
+  border: none;
+  border-radius: 0;
+  background-position:center;
+
+
+}
+
+
+
+.card-label {
+  outline: 10;
+  padding: 12px;
+  color: rgb(255, 255, 255);
+  background-color: rgb(203, 7, 7);
+  text-align: center;
+  cursor: pointer;
+  max-width: 100%;
+  font-size: 18px;
+  
+}
+
+.card button:hover {
+  opacity: 0.5;
+  background-image: linear-gradient(to bottom, rgb(19, 5, 145), rgb(92, 31, 167));
+  
+
+}
+
+.card-link{
+
+  outline: 10;
+  padding: 12px;
+  color: rgb(0, 0, 0);
+  background-color: rgba(255, 255, 255, 0.457);
+  text-align: center;
+  cursor: pointer;
+  max-width: 100%;
+  font-size: 18px;
+}
